@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\asyncstudentproject\bin\Debug\net8.0\asyncstudentproject.exe
+C:\Users\ASUS\Desktop\asyncstudentproject\bin\Debug\net8.0\asyncstudentproject.deps.json
+C:\Users\ASUS\Desktop\asyncstudentproject\bin\Debug\net8.0\asyncstudentproject.runtimeconfig.json
+C:\Users\ASUS\Desktop\asyncstudentproject\bin\Debug\net8.0\asyncstudentproject.dll
+C:\Users\ASUS\Desktop\asyncstudentproject\bin\Debug\net8.0\asyncstudentproject.pdb
+C:\Users\ASUS\Desktop\asyncstudentproject\obj\Debug\net8.0\asyncstudentproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\asyncstudentproject\obj\Debug\net8.0\asyncstudentproject.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\asyncstudentproject\obj\Debug\net8.0\asyncstudentproject.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\asyncstudentproject\obj\Debug\net8.0\asyncstudentproject.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\asyncstudentproject\obj\Debug\net8.0\asyncstudentproject.dll
+C:\Users\ASUS\Desktop\asyncstudentproject\obj\Debug\net8.0\refint\asyncstudentproject.dll
+C:\Users\ASUS\Desktop\asyncstudentproject\obj\Debug\net8.0\asyncstudentproject.pdb
+C:\Users\ASUS\Desktop\asyncstudentproject\obj\Debug\net8.0\asyncstudentproject.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\asyncstudentproject\obj\Debug\net8.0\ref\asyncstudentproject.dll
